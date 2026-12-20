@@ -132,7 +132,7 @@ public class GestoreConsultazioneTest {
     void trattoSenzaAvvisiNeChiusure() {
         DettagliTratto dettagli = gestore.selezionaTratto(tratto);
 
-        assertEquals(StatoTratto.SCORREVOLE, dettagli.stato());
+        assertEquals(StatoTratto.REGOLARE, dettagli.stato());
         assertTrue(dettagli.chiusure().isEmpty());
         assertTrue(dettagli.avvisi().isEmpty());
     }

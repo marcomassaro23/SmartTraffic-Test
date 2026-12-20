@@ -7,7 +7,7 @@ import java.util.Objects;
 @Getter
 public class TrattoStradale {
     private final String nome;
-    private StatoTratto stato = StatoTratto.SCORREVOLE;
+    private StatoTratto stato = StatoTratto.REGOLARE;
 
     public TrattoStradale(String nome) {
         this.nome = nome;
