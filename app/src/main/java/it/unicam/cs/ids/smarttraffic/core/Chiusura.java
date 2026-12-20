@@ -51,4 +51,8 @@ public class Chiusura {
         }
         fine = LocalDateTime.now();
     }
+
+    public boolean siSovrappone(LocalDateTime inizio, LocalDateTime fine) {
+        return this.inizio.isBefore(fine) && inizio.isBefore(this.fine);
+    }
 }
