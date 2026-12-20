@@ -41,6 +41,9 @@ public class GestoreChiusure {
         }
         Chiusura c = new Chiusura(tratto, motivazione, inizio, fine);
         chiusure.add(c);
+        if (c.isAttiva() && tratto.getStato() != StatoTratto.CHIUSO) {
+            tratto.aggiornaStato(StatoTratto.CHIUSO);
+        }
         notificaInteressati(tratto, "Chiusura programmata su " + tratto.getNome() + ": " + motivazione);
         return c;
     }

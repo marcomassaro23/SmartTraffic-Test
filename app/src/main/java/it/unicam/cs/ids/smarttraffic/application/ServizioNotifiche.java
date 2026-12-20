@@ -10,5 +10,7 @@ public interface ServizioNotifiche {
     boolean invia(Notifica notifica);
 
     /** Restituisce i cittadini interessati al tratto. */
-    List<Cittadino> individuaDestinatari(TrattoStradale tratto);
+    default List<Cittadino> individuaDestinatari(TrattoStradale tratto) {
+        return List.of();
+    }
 }
